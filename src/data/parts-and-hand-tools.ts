@@ -1,0 +1,96 @@
+import type { Product } from './product-types'
+
+export const partsAndHandTools: readonly Product[] = [
+  {
+    id: 'btali-bt-2200-hpw-parts',
+    previousIds: [
+      'btali-bt-2200-hpw-brass-cylinder',
+      'btali-bt-2200-hpw-crankcase',
+      'btali-bt-2200-hpw-oil-sight-glass',
+      'btali-bt-2200-hpw-crankshaft',
+      'btali-bt-2200-hpw-connecting-rod-plunger',
+      'btali-bt-2200-hpw-water-seal-kit',
+      'btali-bt-2200-hpw-plunger-oil-seal',
+      'btali-bt-2200-hpw-check-valve',
+      'btali-bt-2200-hpw-crankshaft-oil-seal',
+      'btali-bt-2200-hpw-water-outlet-cone-valve',
+      'btali-bt-2200-hpw-pressure-regulator-valve',
+      'btali-bt-2200-hpw-water-inlet',
+      'btali-bt-2200-hpw-water-inlet-connector',
+      'btali-bt-2200-hpw-flange',
+      'btali-bt-2200-hpw-dipstick',
+    ],
+    name: 'BTALI BT 2200 HPW Spare Parts & Accessories',
+    brand: 'BTALI',
+    model: 'BT 2200 HPW',
+    category: 'Pressure Washer Parts',
+    description: 'Parts for replacing worn or damaged pump and water-flow components on the BT 2200 HPW pressure washer. The sheet also shows the standard accessories that come with the washer.',
+    features: [
+      'Pump components include the brass cylinder, crankcase, oil sight glass, crankshaft, connecting rod and plunger, flange and dipstick.',
+      'Seals and water-path components include the water seal kit, plunger oil seal, crankshaft oil seal, check valve, outlet cone valve, pressure regulator valve, water inlet and water inlet connector.',
+      'Washer box contents include the heavy-duty spray gun, 10 m steel hose, suction pipe, extension rod, O-ring kits and inlet strainer.',
+    ],
+    image: {
+      path: 'images/catalogue/btali-washer-parts.jpg',
+      alt: 'BTALI BT 2200 HPW sheet showing in-box accessories above the replacement parts',
+      catalogueSheet: true,
+    },
+  },
+  {
+    id: 'eastman-hand-tools',
+    previousIds: [
+      'eastman-open-end-spanner', 'eastman-adjustable-spanner', 'eastman-combination-spanner',
+      'eastman-socket-tool', 'eastman-sliding-t-handle', 'eastman-bolt-cutter', 'eastman-hex-key-set',
+      'eastman-bottle-jack', 'eastman-riveting-tool', 'eastman-rotary-hand-pump',
+    ],
+    name: 'Eastman / JRS Drive Hand Tools',
+    brand: 'Eastman / JRS Drive',
+    brandLogo: 'images/catalogue/eastman-logo.jpg',
+    category: 'Hand Tools',
+    additionalCategories: ['Lifting Equipment', 'Lubrication Equipment'],
+    description: 'Tools for workshop jobs such as tightening fasteners, cutting bolts and joining parts with rivets. The range includes double open-end, adjustable and combination spanners, socket and drive tools, a sliding T-handle, a bolt cutter, hex keys, a hydraulic bottle jack, a two-handle riveting tool and a rotary hand pump.',
+    image: {
+      path: 'images/catalogue/eastman-hand-tools.jpg',
+      alt: 'Eastman and JRS Drive range sheet with spanners, drive tools, cutting tools, a bottle jack and a hand pump',
+      catalogueSheet: true,
+    },
+  },
+  {
+    id: 'taparia-hand-tools',
+    previousIds: [
+      'taparia-adjustable-spanner', 'taparia-combination-pliers', 'taparia-screwdriver',
+      'taparia-claw-hammer', 'taparia-wire-service-pliers', 'taparia-pipe-wrench', 'taparia-hex-key-set',
+      'taparia-socket-set', 'taparia-flat-chisel', 'taparia-g-clamp', 'taparia-ball-pein-hammer',
+      'taparia-adjustable-pliers', 'taparia-long-nose-pliers', 'taparia-bolt-cutter',
+      'taparia-locking-pliers', 'taparia-ratchet-handle', 'taparia-diagonal-cutting-pliers', 'taparia-mallet',
+    ],
+    name: 'Taparia Hand Tools',
+    brand: 'Taparia',
+    category: 'Hand Tools',
+    description: 'Hand tools for turning nuts and screws, gripping and cutting materials, and holding pieces in place. The range includes spanners, pipe wrenches, pliers, screwdrivers, hex keys, sockets, ratchet handles, hammers, a mallet, a flat chisel, a G-clamp and cutters.',
+    image: {
+      path: 'images/catalogue/taparia-hand-tools.jpg',
+      alt: 'Taparia range sheet with a socket set and an assortment of hand tools',
+      catalogueSheet: true,
+    },
+    additionalImages: [
+      {
+        path: 'images/products/taparia-screwdrivers.jpg',
+        alt: 'Taparia screwdrivers with green handles and different tip styles',
+      },
+    ],
+  },
+  {
+    id: 'tir-special-hand-tools',
+    previousIds: ['tir-slide-hammer', 'tir-slotted-service-sockets', 'tir-multi-pin-holding-tool'],
+    name: 'TIR Special Hand Tools',
+    brand: 'TIR',
+    category: 'Hand Tools',
+    description: 'A range of service tools for two-, three- and four-wheelers. The cover shows a slide hammer alongside attachments, slotted service sockets and a long-handled multi-pin tool.',
+    image: {
+      path: 'images/catalogue/tir-special-hand-tools.jpg',
+      alt: 'TIR special hand tools cover with a slide hammer, service sockets and long-handled tools',
+      catalogueSheet: true,
+    },
+  },
+]
